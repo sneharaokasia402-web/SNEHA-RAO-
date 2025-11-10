@@ -1,0 +1,5 @@
+{
+  "name": "AI Document Summarizer",
+  "description": "An elegant web application that uses the Gemini API to briefly summarize long documents and extract key points, presenting them in a clear and readable format.",
+  "requestFramePermissions": []
+}
